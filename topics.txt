@@ -1,0 +1,6 @@
+Input handling: input, submit, change events — search, form, checkbox, email
+Getting and using input values (.value)
+Class manipulation with classList: add, remove, toggle
+DOM insertion methods: append, prepend, before, after
+Styling elements dynamically (element.style)
+Building interactive UI components - mobile burger menu
